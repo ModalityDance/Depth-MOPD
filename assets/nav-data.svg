@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="36" viewBox="0 0 88 36" role="img">
+  <title>Data</title>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="1" y="1" width="86" height="34" rx="17" fill="#141f39" stroke="#415376"/>
+    <path transform="translate(13 8)" d="M2.5 5a7.5 3 0 1 0 15 0 7.5 3 0 1 0-15 0v10a7.5 3 0 0 0 15 0V5M2.5 10a7.5 3 0 0 0 15 0" fill="none" stroke="#ffcc97" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="55.5" y="23" fill="#fafcff" font-weight="bold" font-size="14" text-anchor="middle">Data</text>
+  </g>
+</svg>
