@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 640px)" srcset="assets/mind-mopd-mobile.webp">
-    <img src="assets/mind-mopd.webp" width="100%" alt="Mind-MOPD — A Fusion of Minds">
+    <source media="(max-width: 640px)" srcset="assets/depth-mopd-mobile.webp">
+    <img src="assets/depth-mopd.webp" width="100%" alt="Depth-MOPD — A Fusion of Minds">
   </picture>
 </p>
 
@@ -19,21 +19,21 @@
 </p>
 
 <p align="center">
-  <strong>Mind-MOPD</strong> trains one student with math, coding and instruction-following specialists.<br>
+  <strong>Depth-MOPD</strong> trains one student with math, coding and instruction-following specialists.<br>
   Across eight benchmarks, it closes <strong>about 90%</strong> of the gap between the base model and the specialists.
 </p>
 
 <p align="center">
-  <a href="https://huggingface.co/ModalityDance/Mind-MOPD-R1-Distill-Qwen-1.5B"><img src="assets/result-15b.svg" width="248" alt="R1-Distill-Qwen 1.5B · 91.79% overall recovery · +14.50 pp vs. MOPD"></a>
-  <a href="https://huggingface.co/ModalityDance/Mind-MOPD-SmolLM3-3B"><img src="assets/result-3b.svg" width="248" alt="SmolLM3 3B · 88.94% overall recovery · +8.17 pp vs. MOPD"></a>
-  <a href="https://huggingface.co/ModalityDance/Mind-MOPD-R1-Distill-Qwen-7B"><img src="assets/result-7b.svg" width="248" alt="R1-Distill-Qwen 7B · 89.86% overall recovery · +11.75 pp vs. MOPD"></a>
+  <a href="https://huggingface.co/ModalityDance/Depth-MOPD-R1-Distill-Qwen-1.5B"><img src="assets/result-15b.svg" width="248" alt="R1-Distill-Qwen 1.5B · 91.79% overall recovery · +14.50 pp vs. MOPD"></a>
+  <a href="https://huggingface.co/ModalityDance/Depth-MOPD-SmolLM3-3B"><img src="assets/result-3b.svg" width="248" alt="SmolLM3 3B · 88.94% overall recovery · +8.17 pp vs. MOPD"></a>
+  <a href="https://huggingface.co/ModalityDance/Depth-MOPD-R1-Distill-Qwen-7B"><img src="assets/result-7b.svg" width="248" alt="R1-Distill-Qwen 7B · 89.86% overall recovery · +11.75 pp vs. MOPD"></a>
   <br>
   <sub><a href="docs/reproduction.md#metrics">Overall recovery</a> · Gains in percentage points · Private checkpoints on Hugging Face</sub>
 </p>
 
 ## How it works
 
-The student generates its own responses. For each token, Mind-MOPD fuses the teachers’ predictions at the output and **three intermediate layers**. Each update selects one rarely visited layer and two with high recent losses.
+The student generates its own responses. For each token, Depth-MOPD fuses the teachers’ predictions at the output and **three intermediate layers**. Each update selects one rarely visited layer and two with high recent losses.
 
 <img src="assets/overview.png" alt="Teacher weights reflect how well each specialist’s expertise aligns with the correction the student needs. Recent losses and visit counts determine the next three layers." width="100%">
 
@@ -79,7 +79,7 @@ python train.py 1.5b
 <details>
 <summary><strong>Reproduce the main results</strong> · 8 benchmarks</summary>
 
-Recompute all three models’ aggregate scores from the [saved percentages](results/mind.json) with Python alone.
+Recompute all three models’ aggregate scores from the [saved percentages](results/depth.json) with Python alone.
 
 ```bash
 python -m evaluation.summarize
@@ -104,7 +104,7 @@ For fresh predictions, follow the [benchmark setup and grading guide](docs/repro
 
 ## Community
 
-[Open an issue](https://github.com/ModalityDance/Mind-MOPD/issues) with the model size, environment and a minimal example.
+[Open an issue](https://github.com/ModalityDance/Depth-MOPD/issues) with the model size, environment and a minimal example.
 
 ## Acknowledgements
 
@@ -117,7 +117,7 @@ Thanks to [verl](https://github.com/verl-project/verl), [OPD](https://github.com
 <summary><strong>BibTeX</strong> · A Fusion of Minds</summary>
 
 ```bibtex
-@unpublished{you2026mindmopd,
+@unpublished{you2026depthmopd,
   title = {A Fusion of Minds: Multi-Teacher On-Policy Distillation across Dynamic Depth},
   author = {You, Runyang and Liu, Zhiyuan and Yu, Tiezheng and Li, Yongqi and Li, Wenjie},
   year = {2026},

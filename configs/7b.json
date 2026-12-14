@@ -1,5 +1,5 @@
 {
-  "checkpoint": "ModalityDance/Mind-MOPD-R1-Distill-Qwen-7B",
+  "checkpoint": "ModalityDance/Depth-MOPD-R1-Distill-Qwen-7B",
   "models": {
     "student": {
       "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-7B",
@@ -43,7 +43,7 @@
     "trainer.total_training_steps": 100
   },
   "methods": {
-    "mind": {},
+    "depth": {},
     "mopd": {
       "actor_rollout_ref.actor.use_layerwise_opd_distillation": false,
       "actor_rollout_ref.actor.expertalign_layerwise_per_layer": false,

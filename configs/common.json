@@ -112,7 +112,7 @@
     "hf_model"
   ],
   "data.val_files": [],
-  "trainer.project_name": "Mind-MOPD",
+  "trainer.project_name": "Depth-MOPD",
   "trainer.logger": [
     "console",
     "swanlab"

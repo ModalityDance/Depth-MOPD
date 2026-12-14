@@ -1,6 +1,6 @@
-# Reproducing Mind-MOPD
+# Reproducing Depth-MOPD
 
-[← Mind-MOPD](../README.md) · [Checkpoints](#checkpoints) · [Environment](#training-environment) · [Data](#training-data) · [Teachers](#students-and-teachers) · [Training](#training) · [Evaluation](#evaluation) · [Implementation](#implementation)
+[← Depth-MOPD](../README.md) · [Checkpoints](#checkpoints) · [Environment](#training-environment) · [Data](#training-data) · [Teachers](#students-and-teachers) · [Training](#training) · [Evaluation](#evaluation) · [Implementation](#implementation)
 
 Run the commands from the repository root. For training or evaluation, create the Python 3.12 environment below and install the [training dependencies](#training-environment).
 
@@ -25,9 +25,9 @@ The three Hugging Face repositories are currently private. Models and datasets r
 
 | Final model | Config | Steps | GPUs | Rollout / minibatch | Overall recovery |
 |---|---|---:|---:|---:|---:|
-| [R1-Distill-Qwen-1.5B](https://huggingface.co/ModalityDance/Mind-MOPD-R1-Distill-Qwen-1.5B) | [1.5b](../configs/1.5b.json) | 150 | 4 | 16 / 8 | 91.79% |
-| [SmolLM3-3B](https://huggingface.co/ModalityDance/Mind-MOPD-SmolLM3-3B) | [3b](../configs/3b.json) | 150 | 8 | 128 / 64 | 88.94% |
-| [R1-Distill-Qwen-7B](https://huggingface.co/ModalityDance/Mind-MOPD-R1-Distill-Qwen-7B) | [7b](../configs/7b.json) | 100 | 8 | 128 / 64 | 89.86% |
+| [R1-Distill-Qwen-1.5B](https://huggingface.co/ModalityDance/Depth-MOPD-R1-Distill-Qwen-1.5B) | [1.5b](../configs/1.5b.json) | 150 | 4 | 16 / 8 | 91.79% |
+| [SmolLM3-3B](https://huggingface.co/ModalityDance/Depth-MOPD-SmolLM3-3B) | [3b](../configs/3b.json) | 150 | 8 | 128 / 64 | 88.94% |
+| [R1-Distill-Qwen-7B](https://huggingface.co/ModalityDance/Depth-MOPD-R1-Distill-Qwen-7B) | [7b](../configs/7b.json) | 100 | 8 | 128 / 64 | 89.86% |
 
 ## Training environment
 
@@ -97,7 +97,7 @@ python -m scripts.prepare 7b --models
 python train.py 7b
 ```
 
-The default method is `mind`. For the two output-only baselines use `python train.py 7b --method mopd`
+The default method is `depth`. For the two output-only baselines use `python train.py 7b --method mopd`
 for source-domain routing or `python train.py 7b --method router` for token-level cosine routing.
 The same flags work at each scale. Settings combine [shared parameters](../configs/common.json)
 with the selected scale and method. Each prompt generates two completions.
@@ -105,13 +105,13 @@ The 1.5B recipe preserves sequential order. The 3B and 7B recipes use a random s
 
 ```bash
 python inference.py 1.5b "Explain the Euclidean algorithm." \
-  --model outputs/1.5b-mind/global_step_150/actor/huggingface
+  --model outputs/1.5b-depth/global_step_150/actor/huggingface
 ```
 
 ## Evaluation
 
 See [main-table results](../results/main.csv) for the rounded scores of the included methods.
-To recompute the paper's aggregate scores from the [saved benchmark percentages](../results/mind.json),
+To recompute the paper's aggregate scores from the [saved benchmark percentages](../results/depth.json),
 run `python -m evaluation.summarize`. This requires only Python.
 
 For a fresh evaluation, fetch the benchmark inputs and pinned checkers. The [protocol](../configs/evaluation.json)
@@ -131,11 +131,11 @@ python -m scripts.fetch_data eval qwen
 python -m scripts.fetch_data eval smollm3
 
 python -m evaluation.generate 1.5b --out outputs/eval-1.5b \
-  --model outputs/1.5b-mind/global_step_150/actor/huggingface
+  --model outputs/1.5b-depth/global_step_150/actor/huggingface
 python -m evaluation.generate 3b --out outputs/eval-3b \
-  --model outputs/3b-mind/global_step_150/actor/huggingface
+  --model outputs/3b-depth/global_step_150/actor/huggingface
 python -m evaluation.generate 7b --out outputs/eval-7b \
-  --model outputs/7b-mind/global_step_100/actor/huggingface
+  --model outputs/7b-depth/global_step_100/actor/huggingface
 ```
 
 ### Grading

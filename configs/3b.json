@@ -1,5 +1,5 @@
 {
-  "checkpoint": "ModalityDance/Mind-MOPD-SmolLM3-3B",
+  "checkpoint": "ModalityDance/Depth-MOPD-SmolLM3-3B",
   "models": {
     "student": {
       "id": "BytedTsinghua-SIA/Open-MOPD-SmolLM3-3B-MixSFT",
@@ -43,7 +43,7 @@
     "trainer.total_training_steps": 150
   },
   "methods": {
-    "mind": {},
+    "depth": {},
     "mopd": {
       "actor_rollout_ref.actor.use_layerwise_opd_distillation": false,
       "actor_rollout_ref.actor.expertalign_layerwise_per_layer": false,

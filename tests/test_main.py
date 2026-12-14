@@ -22,7 +22,7 @@ def test_selector():
 
 
 def test_main_results():
-    scores = json.loads((ROOT / "results/mind.json").read_text())
+    scores = json.loads((ROOT / "results/depth.json").read_text())
     for scale, expected in zip(SCALES, (91.79, 88.94, 89.86), strict=True):
         assert round(summarize(scale, scores[scale])["overall_recovery"], 2) == expected
         assert set(scores[scale]) == set(TASKS)

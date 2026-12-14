@@ -26,7 +26,7 @@ def summarize(scale, scores):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("scores", type=Path, nargs="?", default=ROOT / "results/mind.json")
+    parser.add_argument("scores", type=Path, nargs="?", default=ROOT / "results/depth.json")
     args = parser.parse_args()
     for scale, scores in json.loads(args.scores.read_text()).items():
         print(scale, json.dumps(summarize(scale, scores), indent=2))

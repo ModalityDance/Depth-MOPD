@@ -1,4 +1,4 @@
-"""Launch a single-node Mind-MOPD recipe with the bundled verl runtime."""
+"""Launch a single-node Depth-MOPD recipe with the bundled verl runtime."""
 import argparse
 import json
 import os
@@ -35,7 +35,7 @@ def overrides(scale, method, data, models, output, sandbox):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("scale", choices=SCALES)
-    parser.add_argument("--method", default="mind")
+    parser.add_argument("--method", default="depth")
     parser.add_argument("--data", type=Path)
     parser.add_argument("--models", type=Path)
     parser.add_argument("--output", type=Path)
