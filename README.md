@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 640px)" srcset="assets/depth-mopd-mobile.webp">
-    <img src="assets/depth-mopd.webp" width="100%" alt="Depth-MOPD — A Fusion of Minds">
+    <source media="(max-width: 640px)" srcset="assets/depth-mopd-banner-mobile.svg">
+    <img src="assets/depth-mopd-banner.svg" width="100%" alt="Depth-MOPD — A Fusion of Minds">
   </picture>
 </p>
 
