@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.venv/
+venv/
+dist/
+build/
+
+# Local inputs and generated artifacts
+/data/
+/datasets/
+/models/
+/outputs/
+/logs/
+/checkpoints/
+/runs/
+/external/
+/swanlog/
+/wandb/
+*.parquet
+*.jsonl
+*.safetensors
+*.pt
+*.bin
+*.log
+*.zip
+*.tar*
+*.tgz
+
+# Local settings and credentials
+*.pem
+*.key
+.env*
+.*.env
+.ssh/
+.vscode/
+.idea/
+.DS_Store

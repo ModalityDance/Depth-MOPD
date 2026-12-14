@@ -1,0 +1,19 @@
+{
+  "qwen": {
+    "math": {"n": 16, "temperature": 0.7, "top_p": 0.95, "max_tokens": 31744},
+    "lcb": {"n": 4, "temperature": 0.6, "top_p": 0.95, "max_tokens": 32768},
+    "ifeval_1.5b": {"n": 16, "temperature": 0.7, "top_p": 0.95, "max_tokens": 31744, "seed": 20260920},
+    "ifeval_7b": {"n": 1, "temperature": 0.0, "top_p": 0.95, "max_tokens": 32768, "seed": 20260920},
+    "ifbench": {"n": 1, "temperature": 0.0, "top_p": 1.0, "max_tokens": 32768, "seed": 0}
+  },
+  "smollm3": {
+    "math": {"n": 16, "temperature": 0.6, "top_p": 0.95, "max_tokens": 30000},
+    "lcb": {"n": 4, "temperature": 1.0, "top_p": 0.95, "max_tokens": 30000},
+    "ifeval": {"n": 1, "temperature": 1.0, "top_p": 0.95, "max_tokens": 30000},
+    "ifbench": {"n": 1, "temperature": 1.0, "top_p": 0.95, "max_tokens": 30000}
+  },
+  "shared": {
+    "codecontests": {"n": 16, "temperature": 0.7, "top_p": 0.95, "max_tokens": 15360},
+    "codeelo": {"n": 8, "temperature": 0.6, "top_p": 0.95, "max_tokens": 32768, "seed": 20260928}
+  }
+}

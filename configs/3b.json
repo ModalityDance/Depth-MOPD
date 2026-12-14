@@ -1,0 +1,59 @@
+{
+  "checkpoint": "ModalityDance/Mind-MOPD-SmolLM3-3B",
+  "models": {
+    "student": {
+      "id": "BytedTsinghua-SIA/Open-MOPD-SmolLM3-3B-MixSFT",
+      "revision": "c9e7bad031667828656ead188d7e8ea162c048a4"
+    },
+    "math": {
+      "id": "BytedTsinghua-SIA/Open-MOPD-SmolLM3-3B-RL-Math",
+      "revision": "5e901bb626b69d711074d2832c41ce1aa4232da8"
+    },
+    "code": {
+      "id": "BytedTsinghua-SIA/Open-MOPD-SmolLM3-3B-RL-Code",
+      "revision": "e2ce9beec52381350edcdaefebfd08ea67c21b42"
+    },
+    "if": {
+      "id": "BytedTsinghua-SIA/Open-MOPD-SmolLM3-3B-RL-IF",
+      "revision": "8948051a805883e2db988cae4522de3c29d1d112"
+    }
+  },
+  "pool": "smollm3",
+  "training": {
+    "data.shuffle": true,
+    "data.train_batch_size": 128,
+    "data.max_prompt_length": 2304,
+    "data.max_response_length": 16384,
+    "data.chat_template_profile": null,
+    "data.no_preassistant_eos_data_sources": [],
+    "data.apply_chat_template_kwargs.enable_thinking": true,
+    "actor_rollout_ref.actor.ppo_mini_batch_size": 64,
+    "actor_rollout_ref.actor.ppo_max_token_len_per_gpu": 18688,
+    "actor_rollout_ref.actor.layerwise_opd_candidate_layers": "1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34",
+    "actor_rollout_ref.actor.layerwise_opd_initial_layers": "",
+    "actor_rollout_ref.actor.layerwise_opd_final_block": 35,
+    "actor_rollout_ref.actor.layerwise_opd_student_layers": "1,2,3",
+    "actor_rollout_ref.actor.layerwise_opd_teacher_layers": "1,2,3",
+    "actor_rollout_ref.rollout.max_model_len": 18688,
+    "actor_rollout_ref.rollout.log_prob_max_token_len_per_gpu": 18688,
+    "actor_rollout_ref.ref.log_prob_max_token_len_per_gpu": 18688,
+    "reward_model.micro_batch_size_per_gpu": 128,
+    "trainer.n_gpus_per_node": 8,
+    "trainer.save_freq": 25,
+    "trainer.total_training_steps": 150
+  },
+  "methods": {
+    "mind": {},
+    "mopd": {
+      "actor_rollout_ref.actor.use_layerwise_opd_distillation": false,
+      "actor_rollout_ref.actor.expertalign_layerwise_per_layer": false,
+      "actor_rollout_ref.actor.layerwise_opd_dynamic_selection": false,
+      "reward_model.expertalign_enabled": false
+    },
+    "router": {
+      "actor_rollout_ref.actor.use_layerwise_opd_distillation": false,
+      "actor_rollout_ref.actor.expertalign_layerwise_per_layer": false,
+      "actor_rollout_ref.actor.layerwise_opd_dynamic_selection": false
+    }
+  }
+}
