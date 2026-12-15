@@ -153,12 +153,6 @@ Depth-MOPD/
 
 ### 3. Training & Baselines <span id="running"></span>
 
-| Scale | Config | Steps | GPUs | Rollout / Minibatch | Released Checkpoint |
-|---|---|---:|---:|---:|---|
-| 1.5B | [configs/1.5b.json](configs/1.5b.json) | 150 | 4 | 16 / 8 | [Depth-MOPD-R1-Distill-Qwen-1.5B](https://huggingface.co/ModalityDance/Depth-MOPD-R1-Distill-Qwen-1.5B) |
-| 3B | [configs/3b.json](configs/3b.json) | 150 | 8 | 128 / 64 | [Depth-MOPD-SmolLM3-3B](https://huggingface.co/ModalityDance/Depth-MOPD-SmolLM3-3B) |
-| 7B | [configs/7b.json](configs/7b.json) | 100 | 8 | 128 / 64 | [Depth-MOPD-R1-Distill-Qwen-7B](https://huggingface.co/ModalityDance/Depth-MOPD-R1-Distill-Qwen-7B) |
-
 Launch **Depth-MOPD** (default) or the two output-only baselines (`--method mopd` for domain-routed MOPD, `--method router` for MOPD-Router):
 
 ```bash
