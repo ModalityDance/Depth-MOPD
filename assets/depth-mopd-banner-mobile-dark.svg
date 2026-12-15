@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="390" viewBox="0 0 680 390" role="img">
+  <title>Depth-MOPD — A Fusion of Minds</title>
+  <!-- Warm charcoal editorial card surface -->
+  <rect x="1" y="1" width="678" height="388" rx="18" fill="#171411" stroke="#363029" stroke-width="1.5"/>
+
+  <!-- Top Block: Brand, Title, Subtitle, Tagline -->
+  <g transform="translate(36, 32) scale(0.22)">
+    <path fill="#9FB58E" d="M 49.51 0 L 99.02 102.28 L 0 102.28 Z"/>
+    <path fill="#247A52" d="M 148.53 0 L 198.03 102.28 L 99.02 102.28 Z"/>
+    <path fill="#171411" fill-rule="evenodd" d="M 183.52 74.45 C 187.52 72.14 190.72 69.88 193.11 67.67 C 195.51 65.47 197.12 63.32 197.97 61.23 C 198.81 59.15 198.99 56.85 198.49 54.36 C 198 51.86 196.56 49.17 194.18 46.3 C 191.79 43.42 188.3 40.56 183.69 37.72 C 178.29 34.38 172.62 31.9 166.69 30.3 C 160.75 28.7 154.69 28.08 148.5 28.42 C 143.73 28.67 139.04 29.64 134.45 31.34 C 131.17 32.54 126.95 34.63 121.81 37.6 L 99.02 50.76 L 159.65 88.23 Z M 114.93 50.12 L 128.83 42.1 C 134.03 39.1 138.22 37.17 141.4 36.33 C 145.8 35.17 150.84 34.98 156.52 35.78 C 162.19 36.57 168.2 38.93 174.54 42.85 C 179.12 45.68 182.44 48.42 184.49 51.07 C 186.54 53.73 187.48 56.24 187.31 58.61 C 187.19 60.3 186.26 62.09 184.52 63.98 C 182.78 65.88 179.73 68.08 175.37 70.6 L 161.25 78.75 Z"/>
+    <path fill="#D97848" fill-rule="evenodd" d="M 183.52 70.27 C 187.52 67.97 190.72 65.71 193.11 63.5 C 195.51 61.29 197.12 59.15 197.97 57.06 C 198.81 54.98 198.99 52.68 198.49 50.18 C 198 47.68 196.56 45 194.18 42.12 C 191.79 39.25 188.3 36.39 183.69 33.54 C 178.29 30.2 172.62 27.73 166.69 26.13 C 160.75 24.53 154.69 23.9 148.5 24.25 C 143.73 24.5 139.04 25.47 134.45 27.16 C 131.17 28.37 126.95 30.46 121.81 33.43 L 99.02 46.59 L 159.65 84.06 Z M 114.93 45.95 L 128.83 37.93 C 134.03 34.92 138.22 33 141.4 32.16 C 145.8 31 150.84 30.81 156.52 31.61 C 162.19 32.4 168.2 34.75 174.54 38.68 C 179.12 41.5 182.44 44.25 184.49 46.9 C 186.54 49.55 187.48 52.07 187.31 54.44 C 187.19 56.12 186.26 57.91 184.52 59.81 C 182.78 61.7 179.73 63.91 175.37 66.43 L 161.25 74.58 Z"/>
+    <path fill="#247A52" d="M 148.62 0.24 L 127.04 44.84 L 170.45 45.67 Z"/>
+  </g>
+  <text x="90" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="2.2" fill="#7EC49E">MODALITYDANCE</text>
+
+  <text x="36" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="700" fill="#F5EFE7">Depth-MOPD</text>
+  <text x="38" y="148" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="21" fill="#E89160">A Fusion of Minds</text>
+  <text x="38" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#A89F94">Intermediate Prediction Fusion  ·  Dynamic Depth Selection</text>
+
+  <line x1="36" y1="196" x2="644" y2="196" stroke="#2D2721" stroke-width="1"/>
+
+  <!-- Bottom Diagram: Scaled Depthwise Fusion -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 88 232 C 125 232, 155 256, 212 262 C 275 268, 305 242, 360 248 C 415 254, 455 278, 508 274 C 542 272, 560 254, 582 254" stroke="#E5824E" stroke-width="4" stroke-opacity="0.32"/>
+    <path d="M 88 232 C 125 232, 155 256, 212 262 C 275 268, 305 242, 360 248 C 415 254, 455 278, 508 274 C 542 272, 560 254, 582 254" stroke="#E5824E" stroke-width="1.5" stroke-opacity="0.90"/>
+
+    <path d="M 88 276 C 128 276, 160 278, 212 278 C 275 278, 305 288, 360 284 C 415 280, 455 262, 508 265 C 542 267, 560 276, 582 276" stroke="#E8B866" stroke-width="4" stroke-opacity="0.32"/>
+    <path d="M 88 276 C 128 276, 160 278, 212 278 C 275 278, 305 288, 360 284 C 415 280, 455 262, 508 265 C 542 267, 560 276, 582 276" stroke="#E8B866" stroke-width="1.5" stroke-opacity="0.90"/>
+
+    <path d="M 88 320 C 128 320, 160 294, 212 294 C 275 294, 305 310, 360 306 C 415 302, 455 298, 508 298 C 542 298, 560 298, 582 298" stroke="#DC82A2" stroke-width="4" stroke-opacity="0.32"/>
+    <path d="M 88 320 C 128 320, 160 294, 212 294 C 275 294, 305 310, 360 306 C 415 302, 455 298, 508 298 C 542 298, 560 298, 582 298" stroke="#DC82A2" stroke-width="1.5" stroke-opacity="0.90"/>
+  </g>
+
+  <!-- Specialist Pills -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">
+    <rect x="38" y="219" width="50" height="25" rx="12.5" fill="#2B1D16" stroke="#E5824E" stroke-width="1.2"/>
+    <text x="63" y="235.5" fill="#F2A479">Math</text>
+
+    <rect x="38" y="263" width="50" height="25" rx="12.5" fill="#2B2416" stroke="#E8B866" stroke-width="1.2"/>
+    <text x="63" y="279.5" fill="#F2CD85">Code</text>
+
+    <rect x="38" y="307" width="50" height="25" rx="12.5" fill="#2A1B22" stroke="#DC82A2" stroke-width="1.2"/>
+    <text x="63" y="323.5" fill="#ECA3BD">IF</text>
+  </g>
+
+  <!-- 7 Layer Cards -->
+  <!-- Layer 1 (Inactive) -->
+  <rect x="116" y="218" width="46" height="118" rx="9" fill="#1F1B17" fill-opacity="0.94" stroke="#3A332C" stroke-width="1.2"/>
+  <circle cx="139" cy="231" r="3.4" fill="#574E45"/>
+  <g fill="#352F29">
+    <rect x="126" y="290" width="5" height="22" rx="1.5"/>
+    <rect x="133" y="284" width="5" height="28" rx="1.5"/>
+    <rect x="140" y="294" width="5" height="18" rx="1.5"/>
+    <rect x="147" y="288" width="5" height="24" rx="1.5"/>
+  </g>
+
+  <!-- Layer 2 (Active: Layer i) -->
+  <rect x="188" y="214" width="50" height="126" rx="9" fill="#261D17" fill-opacity="0.96" stroke="#E5824E" stroke-width="1.7"/>
+  <circle cx="213" cy="228" r="3.8" fill="#E5824E"/>
+  <g>
+    <rect x="199" y="298" width="5.5" height="12" rx="1" fill="#E5824E"/>
+    <rect x="199" y="287" width="5.5" height="11" rx="1" fill="#E8B866"/>
+    <rect x="199" y="277" width="5.5" height="10" rx="1" fill="#DC82A2"/>
+    <rect x="206.5" y="292" width="5.5" height="18" rx="1" fill="#E5824E"/>
+    <rect x="206.5" y="276" width="5.5" height="16" rx="1" fill="#E8B866"/>
+    <rect x="206.5" y="262" width="5.5" height="14" rx="1" fill="#DC82A2"/>
+    <rect x="214" y="296" width="5.5" height="14" rx="1" fill="#E5824E"/>
+    <rect x="214" y="284" width="5.5" height="12" rx="1" fill="#E8B866"/>
+    <rect x="214" y="273" width="5.5" height="11" rx="1" fill="#DC82A2"/>
+    <rect x="221.5" y="300" width="5.5" height="10" rx="1" fill="#E5824E"/>
+    <rect x="221.5" y="291" width="5.5" height="9" rx="1" fill="#E8B866"/>
+    <rect x="221.5" y="282" width="5.5" height="9" rx="1" fill="#DC82A2"/>
+  </g>
+
+  <!-- Layer 3 (Inactive) -->
+  <rect x="264" y="218" width="46" height="118" rx="9" fill="#1F1B17" fill-opacity="0.94" stroke="#3A332C" stroke-width="1.2"/>
+  <circle cx="287" cy="231" r="3.4" fill="#574E45"/>
+  <g fill="#352F29">
+    <rect x="274" y="286" width="5" height="26" rx="1.5"/>
+    <rect x="281" y="280" width="5" height="32" rx="1.5"/>
+    <rect x="288" y="292" width="5" height="20" rx="1.5"/>
+    <rect x="295" y="296" width="5" height="16" rx="1.5"/>
+  </g>
+
+  <!-- Layer 4 (Active: Layer j) -->
+  <rect x="336" y="214" width="50" height="126" rx="9" fill="#261D17" fill-opacity="0.96" stroke="#E5824E" stroke-width="1.7"/>
+  <circle cx="361" cy="228" r="3.8" fill="#E5824E"/>
+  <g>
+    <rect x="347" y="290" width="5.5" height="20" rx="1" fill="#E5824E"/>
+    <rect x="347" y="276" width="5.5" height="14" rx="1" fill="#E8B866"/>
+    <rect x="347" y="268" width="5.5" height="8" rx="1" fill="#DC82A2"/>
+    <rect x="354.5" y="282" width="5.5" height="28" rx="1" fill="#E5824E"/>
+    <rect x="354.5" y="265" width="5.5" height="17" rx="1" fill="#E8B866"/>
+    <rect x="354.5" y="257" width="5.5" height="8" rx="1" fill="#DC82A2"/>
+    <rect x="362" y="294" width="5.5" height="16" rx="1" fill="#E5824E"/>
+    <rect x="362" y="281" width="5.5" height="13" rx="1" fill="#E8B866"/>
+    <rect x="362" y="274" width="5.5" height="7" rx="1" fill="#DC82A2"/>
+    <rect x="369.5" y="299" width="5.5" height="11" rx="1" fill="#E5824E"/>
+    <rect x="369.5" y="289" width="5.5" height="10" rx="1" fill="#E8B866"/>
+    <rect x="369.5" y="283" width="5.5" height="6" rx="1" fill="#DC82A2"/>
+  </g>
+
+  <!-- Layer 5 (Inactive) -->
+  <rect x="412" y="218" width="46" height="118" rx="9" fill="#1F1B17" fill-opacity="0.94" stroke="#3A332C" stroke-width="1.2"/>
+  <circle cx="435" cy="231" r="3.4" fill="#574E45"/>
+  <g fill="#352F29">
+    <rect x="422" y="284" width="5" height="28" rx="1.5"/>
+    <rect x="429" y="290" width="5" height="22" rx="1.5"/>
+    <rect x="436" y="294" width="5" height="18" rx="1.5"/>
+    <rect x="443" y="298" width="5" height="14" rx="1.5"/>
+  </g>
+
+  <!-- Layer 6 (Active: Layer k) -->
+  <rect x="484" y="214" width="50" height="126" rx="9" fill="#261D17" fill-opacity="0.96" stroke="#E5824E" stroke-width="1.7"/>
+  <circle cx="509" cy="228" r="3.8" fill="#E5824E"/>
+  <g>
+    <rect x="495" y="296" width="5.5" height="14" rx="1" fill="#E5824E"/>
+    <rect x="495" y="276" width="5.5" height="20" rx="1" fill="#E8B866"/>
+    <rect x="495" y="269" width="5.5" height="7" rx="1" fill="#DC82A2"/>
+    <rect x="502.5" y="290" width="5.5" height="20" rx="1" fill="#E5824E"/>
+    <rect x="502.5" y="262" width="5.5" height="28" rx="1" fill="#E8B866"/>
+    <rect x="502.5" y="254" width="5.5" height="8" rx="1" fill="#DC82A2"/>
+    <rect x="510" y="298" width="5.5" height="12" rx="1" fill="#E5824E"/>
+    <rect x="510" y="282" width="5.5" height="16" rx="1" fill="#E8B866"/>
+    <rect x="510" y="276" width="5.5" height="6" rx="1" fill="#DC82A2"/>
+    <rect x="517.5" y="302" width="5.5" height="8" rx="1" fill="#E5824E"/>
+    <rect x="517.5" y="292" width="5.5" height="10" rx="1" fill="#E8B866"/>
+    <rect x="517.5" y="287" width="5.5" height="5" rx="1" fill="#DC82A2"/>
+  </g>
+
+  <!-- Layer 7 (Output) -->
+  <rect x="558" y="214" width="50" height="126" rx="9" fill="#261D17" fill-opacity="0.96" stroke="#E5824E" stroke-width="1.7"/>
+  <circle cx="583" cy="228" r="3.8" fill="#5EC28E"/>
+  <g>
+    <rect x="569" y="282" width="5.5" height="28" rx="1" fill="#E5824E"/>
+    <rect x="569" y="266" width="5.5" height="16" rx="1" fill="#E8B866"/>
+    <rect x="569" y="259" width="5.5" height="7" rx="1" fill="#DC82A2"/>
+    <rect x="576.5" y="270" width="5.5" height="40" rx="1" fill="#E5824E"/>
+    <rect x="576.5" y="256" width="5.5" height="14" rx="1" fill="#E8B866"/>
+    <rect x="576.5" y="251" width="5.5" height="5" rx="1" fill="#DC82A2"/>
+    <rect x="584" y="296" width="5.5" height="14" rx="1" fill="#E5824E"/>
+    <rect x="584" y="288" width="5.5" height="8" rx="1" fill="#E8B866"/>
+    <rect x="584" y="285" width="5.5" height="3" rx="1" fill="#DC82A2"/>
+    <rect x="591.5" y="302" width="5.5" height="8" rx="1" fill="#E5824E"/>
+    <rect x="591.5" y="296" width="5.5" height="6" rx="1" fill="#E8B866"/>
+    <rect x="591.5" y="293" width="5.5" height="3" rx="1" fill="#DC82A2"/>
+  </g>
+
+  <!-- Captions -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">
+    <text x="213" y="362" fill="#E89160">Layer i</text>
+    <text x="361" y="362" fill="#E89160">Layer j</text>
+    <text x="509" y="362" fill="#E89160">Layer k</text>
+    <text x="583" y="362" fill="#7EC49E">Output</text>
+  </g>
+</svg>

@@ -2,6 +2,10 @@
 
 <p align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="assets/depth-mopd-banner-mobile-dark.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/depth-mopd-banner-dark.svg">
+    <source media="(prefers-color-scheme: light) and (max-width: 640px)" srcset="assets/depth-mopd-banner-mobile.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/depth-mopd-banner.svg">
     <source media="(max-width: 640px)" srcset="assets/depth-mopd-banner-mobile.svg">
     <img src="assets/depth-mopd-banner.svg" width="100%" alt="Depth-MOPD — A Fusion of Minds">
   </picture>
@@ -14,12 +18,12 @@
 
 <p align="center">
   <!-- TODO: update arXiv ID, Project Page, and Hugging Face Collection URLs once live -->
-  <a href="https://arxiv.org/abs/xxxx.xxxxx"><img src="assets/nav-arxiv.svg" alt="arXiv"></a>
-  <a href="https://modalitydance.github.io/Depth-MOPD/"><img src="assets/nav-page.svg" alt="Project Page"></a>
-  <a href="https://huggingface.co/collections/ModalityDance/depth-mopd"><img src="assets/nav-hf.svg" alt="Hugging Face Collection"></a>
-  <a href="#quick-start"><img src="assets/nav-start.svg" alt="Quick start"></a>
-  <a href="docs/reproduction.md"><img src="assets/nav-guide.svg" alt="Reproduction guide"></a>
-  <a href="#citation"><img src="assets/nav-cite.svg" alt="Citation"></a>
+  <a href="https://arxiv.org/abs/xxxx.xxxxx" title="Read the paper on arXiv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-arxiv-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/nav-arxiv.svg"><img src="assets/nav-arxiv.svg" alt="arXiv"></picture></a>
+  <a href="https://modalitydance.github.io/Depth-MOPD/" title="Visit the Depth-MOPD project page"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-page-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/nav-page.svg"><img src="assets/nav-page.svg" alt="Project Page"></picture></a>
+  <a href="https://huggingface.co/collections/ModalityDance/depth-mopd" title="Browse checkpoints on Hugging Face"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-hf-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/nav-hf.svg"><img src="assets/nav-hf.svg" alt="Hugging Face Collection"></picture></a>
+  <a href="#quick-start" title="Jump to Quick Start"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-start-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/nav-start.svg"><img src="assets/nav-start.svg" alt="Quick start"></picture></a>
+  <a href="docs/reproduction.md" title="Read the full Reproduction Guide"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-guide-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/nav-guide.svg"><img src="assets/nav-guide.svg" alt="Reproduction guide"></picture></a>
+  <a href="#citation" title="Jump to Citation"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-cite-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/nav-cite.svg"><img src="assets/nav-cite.svg" alt="Citation"></picture></a>
 </p>
 
 Multi-teacher on-policy distillation (MOPD) consolidates reinforcement learning (RL) specialists into a single student by matching final output distributions, yet RL specialists often diverge most from their shared base model at intermediate layers where substantial teacher–student discrepancies persist. **Depth-MOPD** bridges these intermediate gaps by fusing specialists' internal next-token predictions at dynamically selected depths along the student's own trajectories, without extra projection heads or diagnostic passes. Across two model families and three scales (1.5B, 3B, and 7B), it closes approximately **90%** of the overall base-to-specialist capability gap across mathematics, coding, and instruction following. This repository provides the complete training recipes, bundled `verl` runtime, inference script, and eight-benchmark evaluation pipeline.

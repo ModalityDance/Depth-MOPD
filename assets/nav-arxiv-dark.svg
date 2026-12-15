@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94" height="36" viewBox="0 0 94 36" role="img">
+  <title>arXiv</title>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <rect x="1" y="1" width="92" height="34" rx="17" fill="#1B1815" stroke="#3B342D" stroke-width="1.2"/>
+    <path transform="translate(13 8)" d="M4.5 2.5h7.5l4 4v11a1.5 1.5 0 0 1-1.5 1.5h-10A1.5 1.5 0 0 1 3 17.5v-13.5A1.5 1.5 0 0 1 4.5 2.5z M12 2.5v4h4 M6.5 10.5h7 M6.5 14h5" fill="none" stroke="#E06C5E" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="58.5" y="23" fill="#F2ECE4" font-weight="bold" font-size="14" text-anchor="middle">arXiv</text>
+  </g>
+</svg>
