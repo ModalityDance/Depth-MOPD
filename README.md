@@ -13,10 +13,12 @@
 </p>
 
 <p align="center">
+  <!-- TODO: update arXiv ID, Project Page, and Hugging Face Collection URLs once live -->
+  <a href="https://arxiv.org/abs/xxxx.xxxxx"><img src="assets/nav-arxiv.svg" alt="arXiv"></a>
+  <a href="https://modalitydance.github.io/Depth-MOPD/"><img src="assets/nav-page.svg" alt="Project Page"></a>
+  <a href="https://huggingface.co/collections/ModalityDance/depth-mopd"><img src="assets/nav-hf.svg" alt="Hugging Face Collection"></a>
   <a href="#quick-start"><img src="assets/nav-start.svg" alt="Quick start"></a>
   <a href="docs/reproduction.md"><img src="assets/nav-guide.svg" alt="Reproduction guide"></a>
-  <a href="#data"><img src="assets/nav-data.svg" alt="Training data"></a>
-  <a href="#main-results"><img src="assets/nav-results.svg" alt="Benchmark results"></a>
   <a href="#citation"><img src="assets/nav-cite.svg" alt="Citation"></a>
 </p>
 
@@ -43,7 +45,6 @@ Multi-teacher on-policy distillation (MOPD) consolidates reinforcement learning 
 
 - [🔥 News](#news)
 - [📑 Table of Contents](#table-of-contents)
-- [📊 Main Results](#main-results)
 - [✨ How It Works](#how-it-works)
 - [🚀 Quick Start](#quick-start)
   - [1. Installation](#installation)
@@ -56,38 +57,6 @@ Multi-teacher on-policy distillation (MOPD) consolidates reinforcement learning 
 - [🌱 Acknowledgements](#acknowledgements)
   - [🔗 Related Projects](#related-projects)
 - [📚 Citation](#citation)
-
-## 📊 Main Results <span id="main-results"></span>
-
-<p align="center">
-  <a href="https://huggingface.co/ModalityDance/Depth-MOPD-R1-Distill-Qwen-1.5B"><img src="assets/result-15b.svg" width="248" alt="R1-Distill-Qwen 1.5B · 91.79% overall recovery · +14.50 pp vs. MOPD"></a>
-  <a href="https://huggingface.co/ModalityDance/Depth-MOPD-SmolLM3-3B"><img src="assets/result-3b.svg" width="248" alt="SmolLM3 3B · 88.94% overall recovery · +8.17 pp vs. MOPD"></a>
-  <a href="https://huggingface.co/ModalityDance/Depth-MOPD-R1-Distill-Qwen-7B"><img src="assets/result-7b.svg" width="248" alt="R1-Distill-Qwen 7B · 89.86% overall recovery · +11.75 pp vs. MOPD"></a>
-  <br>
-  <sub><a href="docs/reproduction.md#metrics">Overall recovery</a> · Gains in percentage points · Private checkpoints on Hugging Face</sub>
-</p>
-
-Summary across eight benchmarks spanning mathematics (AIME 2024, AIME 2025, AIMO), coding (LiveCodeBench v5, CodeContests, CodeElo), and instruction following (IFEval, IFBench):
-
-| Backbone | Method | Math | Code | IF | Overall | Mean Rec. | Overall Rec. |
-|---|---|---:|---:|---:|---:|---:|---:|
-| **R1-Distill-Qwen-1.5B** | Base | 38.33 | 7.83 | 29.71 | 25.29 | — | — |
-| | Teachers | 54.60 | 13.61 | 48.85 | 39.02 | — | — |
-| | MOPD | 49.75 | 14.17 | 43.79 | 35.90 | 84.49% | 77.29% |
-| | MOPD-Router | 49.35 | 16.89 | 41.43 | 35.89 | 95.28% | 77.20% |
-| | **Depth-MOPD** | **52.19** | **17.70** | **43.79** | **37.89** | **109.89%** | **91.79%** |
-| **SmolLM3-3B** | Base | 28.99 | 7.07 | 46.51 | 27.52 | — | — |
-| | Teachers | 36.66 | 14.98 | 53.95 | 35.20 | — | — |
-| | MOPD | **36.51** | 12.85 | 51.81 | 33.72 | 80.75% | 80.77% |
-| | MOPD-Router | 36.32 | 14.50 | 50.81 | 33.87 | 82.42% | 82.78% |
-| | **Depth-MOPD** | 35.18 | **15.97** | **51.89** | **34.35** | **88.54%** | **88.94%** |
-| **R1-Distill-Qwen-7B** | Base | 59.03 | 24.28 | 39.83 | 41.05 | — | — |
-| | Teachers | 70.96 | 32.77 | 45.23 | 49.65 | — | — |
-| | MOPD | **68.05** | 31.92 | 43.34 | 47.77 | 76.85% | 78.11% |
-| | MOPD-Router | 67.47 | 32.44 | 43.55 | 47.82 | 78.60% | 78.72% |
-| | **Depth-MOPD** | 67.77 | **33.07** | **45.50** | **48.78** | **93.94%** | **89.86%** |
-
-See [results/main.csv](results/main.csv) for all eight per-benchmark scores, and run `python -m evaluation.summarize` to recompute every aggregate metric from [results/depth.json](results/depth.json).
 
 ## ✨ How It Works <span id="how-it-works"></span>
 
@@ -275,7 +244,7 @@ print(tokenizer.decode(ids[0, inputs.input_ids.shape[-1]:], skip_special_tokens=
 
 ```plaintext
 Depth-MOPD/
-├── assets/                       # Editorial banners, SVG cards, and method figures
+├── assets/                       # Editorial banners, nav pills, and method figures
 ├── configs/                      # Common, scale-specific (1.5b/3b/7b), anchor, and eval configs
 ├── docs/
 │   └── reproduction.md           # Full reproduction guide, protocol notes, and grading details
