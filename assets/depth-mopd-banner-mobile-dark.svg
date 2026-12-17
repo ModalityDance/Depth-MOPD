@@ -13,7 +13,19 @@
   </g>
   <text x="90" y="47" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="2.2" fill="#7EC49E">MODALITYDANCE</text>
 
-  <text x="36" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="700" fill="#F5EFE7">Depth-MOPD</text>
+  <!-- Depth-MOPD Icon -->
+  <g transform="translate(30.5, 73) scale(0.50)">
+    <path fill="#D97848" fill-rule="evenodd" d="M 50 8 L 89 25 L 50 42 L 11 25 Z M 50 14.10 L 75 25 L 50 35.90 L 25 25 Z"/>
+    <path fill="#E5824E" d="M 50 8 L 11 25 L 50 42 L 50 35.90 L 25 25 L 50 14.10 Z"/>
+    <path fill="#E8B866" d="M 50 18.90 L 64 25 L 50 31.10 L 36 25 Z"/>
+    <path fill="#F2CF8D" d="M 50 18.90 L 36 25 L 50 31.10 Z"/>
+    <path fill="#E5824E" d="M 11 50 L 31.65 41 L 50 49 L 68.35 41 L 89 50 L 50 67 Z"/>
+    <path fill="#F2A072" d="M 11 50 L 31.65 41 L 50 49 L 50 67 Z"/>
+    <path fill="#D97848" d="M 11 75 L 31.65 66 L 50 74 L 68.35 66 L 89 75 L 50 92 Z"/>
+    <path fill="#E5824E" d="M 11 75 L 31.65 66 L 50 74 L 50 92 Z"/>
+  </g>
+
+  <text x="90" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="48" font-weight="700" fill="#F5EFE7">Depth-MOPD</text>
   <text x="38" y="148" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="21" fill="#E89160">A Fusion of Minds</text>
   <text x="38" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#A89F94">Intermediate Prediction Fusion  ·  Dynamic Depth Selection</text>
 

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 100 100" role="img">
+  <title>Depth-MOPD Icon</title>
+  <!-- Top hollow isometric layer + central fused core -->
+  <path fill="#D97848" fill-rule="evenodd" d="M 50 8 L 89 25 L 50 42 L 11 25 Z M 50 14.10 L 75 25 L 50 35.90 L 25 25 Z"/>
+  <path fill="#E5824E" d="M 50 8 L 11 25 L 50 42 L 50 35.90 L 25 25 L 50 14.10 Z"/>
+  <path fill="#E8B866" d="M 50 18.90 L 64 25 L 50 31.10 L 36 25 Z"/>
+  <path fill="#F2CF8D" d="M 50 18.90 L 36 25 L 50 31.10 Z"/>
+  <!-- Middle active isometric layer -->
+  <path fill="#E5824E" d="M 11 50 L 31.65 41 L 50 49 L 68.35 41 L 89 50 L 50 67 Z"/>
+  <path fill="#F2A072" d="M 11 50 L 31.65 41 L 50 49 L 50 67 Z"/>
+  <!-- Bottom output isometric layer -->
+  <path fill="#D97848" d="M 11 75 L 31.65 66 L 50 74 L 68.35 66 L 89 75 L 50 92 Z"/>
+  <path fill="#E5824E" d="M 11 75 L 31.65 66 L 50 74 L 50 92 Z"/>
+</svg>

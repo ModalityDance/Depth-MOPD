@@ -11,10 +11,7 @@
   </picture>
 </p>
 
-<p align="center">
-  <strong>Multi-Teacher On-Policy Distillation across Dynamic Depth</strong><br>
-  Runyang You · Zhiyuan Liu · Tiezheng Yu · Yongqi Li · Wenjie Li
-</p>
+<h1 align="center">Multi-Teacher On-Policy Distillation across Dynamic Depth</h1>
 
 <p align="center">
   <!-- TODO: update arXiv ID and Project Page URLs once live -->
@@ -242,7 +239,7 @@ print(tokenizer.decode(ids[0, inputs.input_ids.shape[-1]:], skip_special_tokens=
 
 ```plaintext
 Depth-MOPD/
-├── assets/                       # Editorial banners, nav pills, and method figures
+├── assets/                       # Project icon, editorial banners, nav pills, and method figures
 ├── configs/                      # Common, scale-specific (1.5b/3b/7b), anchor, and eval configs
 ├── docs/
 │   └── reproduction.md           # Full reproduction guide, protocol notes, and grading details
