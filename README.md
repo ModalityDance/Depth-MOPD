@@ -14,8 +14,8 @@
 <h1 align="center">Multi-Teacher On-Policy Distillation across Dynamic Depth</h1>
 
 <p align="center">
-  <!-- TODO: update arXiv ID and Project Page URLs once live -->
-  <a href="https://arxiv.org/abs/xxxx.xxxxx" title="Read the paper on arXiv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-arxiv-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/nav-arxiv.svg"><img src="assets/nav-arxiv.svg" alt="arXiv"></picture></a>
+  <!-- TODO: update Project Page URL once live -->
+  <a href="https://arxiv.org/abs/2612.28238" title="Read the paper on arXiv"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-arxiv-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/nav-arxiv.svg"><img src="assets/nav-arxiv.svg" alt="arXiv"></picture></a>
   <a href="https://modalitydance.github.io/Depth-MOPD/" title="Visit the Depth-MOPD project page"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-page-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/nav-page.svg"><img src="assets/nav-page.svg" alt="Project Page"></picture></a>
   <a href="https://huggingface.co/collections/ModalityDance/depth-mopd-6b20f75b15b6d7a0e258bbd7" title="Browse checkpoints on Hugging Face"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-hf-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/nav-hf.svg"><img src="assets/nav-hf.svg" alt="Hugging Face Collection"></picture></a>
   <a href="#quick-start" title="Jump to Quick Start"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-start-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/nav-start.svg"><img src="assets/nav-start.svg" alt="Quick start"></picture></a>
@@ -39,6 +39,7 @@ Multi-teacher on-policy distillation (MOPD) consolidates reinforcement learning 
 
 ## 🔥 News <span id="news"></span>
 
+- **[2026.12]** Our paper is now available on [arXiv](https://arxiv.org/abs/2612.28238)!
 - **[2026.12]** Released the Depth-MOPD training recipes ([1.5B](configs/1.5b.json), [3B](configs/3b.json), [7B](configs/7b.json)), inference script ([inference.py](inference.py)), and eight-benchmark [evaluation suite](configs/evaluation.json).
 - **[2026.12]** Uploaded final student checkpoints for 1.5B, 3B, and 7B to Hugging Face (currently private under [ModalityDance](https://huggingface.co/ModalityDance)).
 
@@ -298,11 +299,14 @@ This project is licensed under the [MIT License](LICENSE). Upstream `verl` notic
 If you find Depth-MOPD useful in your research, please consider citing:
 
 ```bibtex
-@unpublished{you2026depthmopd,
-  title  = {A Fusion of Minds: Multi-Teacher On-Policy Distillation across Dynamic Depth},
-  author = {You, Runyang and Liu, Zhiyuan and Yu, Tiezheng and Li, Yongqi and Li, Wenjie},
-  year   = {2026},
-  note   = {Manuscript}
+@misc{you2026depthmopd,
+  title         = {A Fusion of Minds: Multi-Teacher On-Policy Distillation across Dynamic Depth},
+  author        = {Runyang You and Zhiyuan Liu and Juntao Cheng and Tiezheng Yu and Yongqi Li and Wenjie Li},
+  year          = {2026},
+  eprint        = {2612.28238},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2612.28238}
 }
 ```
 
