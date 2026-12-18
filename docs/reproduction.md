@@ -21,7 +21,7 @@ Omit `--model` to load the corresponding checkpoint from the Hub if you have acc
 
 ## Checkpoints
 
-The three Hugging Face repositories are currently private. Models and datasets remain subject to their own terms.
+All three final student checkpoints are publicly available in the [Depth-MOPD Collection](https://huggingface.co/collections/ModalityDance/depth-mopd-6b20f75b15b6d7a0e258bbd7). Models and datasets remain subject to their own terms.
 
 | Final model | Config | Steps | GPUs | Rollout / minibatch | Overall recovery |
 |---|---|---:|---:|---:|---:|

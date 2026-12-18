@@ -41,7 +41,7 @@ Multi-teacher on-policy distillation (MOPD) consolidates reinforcement learning 
 
 - **[2026.12]** Our paper is now available on [arXiv](https://arxiv.org/abs/2612.28238)!
 - **[2026.12]** Released the Depth-MOPD training recipes ([1.5B](configs/1.5b.json), [3B](configs/3b.json), [7B](configs/7b.json)), inference script ([inference.py](inference.py)), and eight-benchmark [evaluation suite](configs/evaluation.json).
-- **[2026.12]** Uploaded final student checkpoints for 1.5B, 3B, and 7B to Hugging Face (currently private under [ModalityDance](https://huggingface.co/ModalityDance)).
+- **[2026.12]** Released final student checkpoints for 1.5B, 3B, and 7B in the [Hugging Face Collection](https://huggingface.co/collections/ModalityDance/depth-mopd-6b20f75b15b6d7a0e258bbd7).
 
 ## 📑 Table of Contents <span id="table-of-contents"></span>
 
